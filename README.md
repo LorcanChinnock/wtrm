@@ -23,6 +23,10 @@ npm install -g @ljchinnock/wtrm
 wtrm
 ```
 
+## Lorcan was here
+
+wtrm is one of Lorcan’s projects. They all live in a field of ash that keeps the footprints of everyone who walks it. [Come and walk it](https://lorcanwashere.com/#wtrm).
+
 ## Platforms
 
 macOS, Linux, and Windows. On Windows this runs through Git Bash
